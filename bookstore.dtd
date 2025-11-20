@@ -2,7 +2,3 @@
 <!ELEMENT book (title, author, price, year)>
 <!ATTLIST book category CDATA #REQUIRED>
 <!ELEMENT title (#PCDATA)>
-<!ELEMENT author (#PCDATA)>
-<!ELEMENT price (#PCDATA)>
-<!ELEMENT year (#PCDATA)>
-<!-- syntaxes and brackets -->
